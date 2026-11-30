@@ -9,6 +9,7 @@ project:
   resources:
     - assets/img/og-portrait.jpg
     - .nojekyll
+    - robots.txt
 
 # Draft pages (draft: true in front matter) are removed from the public build.
 draft-mode: gone
