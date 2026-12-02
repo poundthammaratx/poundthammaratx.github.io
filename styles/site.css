@@ -3,8 +3,14 @@
    Colour tokens are CSS variables defined in styles/theme.scss.
    ========================================================================== */
 
+/* ---- Fonts: CMU Serif (Computer Modern, SIL OFL; see assets/fonts/cmu/OFL.txt) ---- */
+@font-face { font-family: "CMU Serif"; font-style: normal; font-weight: 400 500; font-display: swap; src: url("../assets/fonts/cmu/cmu-serif-500-roman.woff2") format("woff2"); }
+@font-face { font-family: "CMU Serif"; font-style: italic; font-weight: 400 500; font-display: swap; src: url("../assets/fonts/cmu/cmu-serif-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "CMU Serif"; font-style: normal; font-weight: 600 700; font-display: swap; src: url("../assets/fonts/cmu/cmu-serif-700-roman.woff2") format("woff2"); }
+@font-face { font-family: "CMU Serif"; font-style: italic; font-weight: 600 700; font-display: swap; src: url("../assets/fonts/cmu/cmu-serif-700-italic.woff2") format("woff2"); }
+
 /* ---- Base ---------------------------------------------------------------- */
-body { font-feature-settings: "kern", "liga", "ss01"; -webkit-font-smoothing: antialiased; background: var(--tw-bg); }
+body { font-feature-settings: "kern", "liga"; -webkit-font-smoothing: antialiased; background: var(--tw-bg); }
 ::selection { background: rgba(31,78,140,.15); }
 main.content { padding-bottom: 3rem; }
 h1, h2, h3, h4, h5, h1.title, .title { letter-spacing: -0.015em; color: var(--tw-heading); }
@@ -122,7 +128,7 @@ thead th { font-size: .76rem; text-transform: uppercase; letter-spacing: .06em; 
 /* ---- Filter bar ----------------------------------------------------------- */
 .filter-bar { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: end; padding: 1rem 1.1rem; background: var(--tw-surface); border: 1px solid var(--tw-line); border-radius: 10px; margin: 1rem 0 .5rem; }
 .filter-bar label { display: flex; flex-direction: column; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--tw-muted); gap: .3rem; }
-.filter-bar select, .filter-bar input { font-family: "Inter", sans-serif; font-size: .88rem; padding: .32rem .5rem; border: 1px solid var(--tw-line-2); border-radius: 6px; background: var(--tw-surface-2); color: var(--tw-text); min-width: 10rem; text-transform: none; letter-spacing: 0; }
+.filter-bar select, .filter-bar input { font-family: inherit; font-size: .88rem; padding: .32rem .5rem; border: 1px solid var(--tw-line-2); border-radius: 6px; background: var(--tw-surface-2); color: var(--tw-text); min-width: 10rem; text-transform: none; letter-spacing: 0; }
 .filter-bar select:focus { border-color: var(--tw-accent); outline: none; box-shadow: 0 0 0 3px rgba(31,78,140,.15); }
 .filter-bar .filter-count { font-family: var(--tw-mono); font-size: .78rem; color: var(--tw-muted); margin-left: auto; align-self: center; }
 @media (max-width: 575.98px) { .filter-bar label, .filter-bar select { width: 100%; } .filter-bar .filter-count { margin-left: 0; } }
