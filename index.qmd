@@ -1,46 +1,10 @@
 ---
 title: "Thammarat Yawisit"
 description: "Engineer at KMITL working on instrumentation, data acquisition and signal processing for experimental physics, including neutrino telescope optical modules and trigger systems."
-page-layout: full
+page-layout: article
 title-block-banner: false
 toc: false
 listing:
-  - id: featured-research
-    contents:
-      - "research/*/index.qmd"
-      - "!research/space/index.qmd"
-    include:
-      featured: true
-    template: _templates/listings/cards.ejs
-    sort: "order"
-    fields: [title, description, categories, status, status-label, evidence, period, path]
-    sort-ui: false
-    filter-ui: false
-    page-size: 3
-  - id: featured-pubs
-    contents: data/publications.yml
-    template: _templates/listings/publications.ejs
-    template-params:
-      mode: featured
-    sort-ui: false
-    filter-ui: false
-    page-size: 500
-  - id: current-teaching
-    contents: data/courses.yml
-    template: _templates/listings/courses.ejs
-    template-params:
-      mode: compact
-    sort-ui: false
-    filter-ui: false
-    page-size: 500
-  - id: featured-engineering
-    contents: "engineering/*/index.qmd"
-    template: _templates/listings/cards.ejs
-    sort: "order"
-    fields: [title, description, categories, status, status-label, evidence, period, path]
-    sort-ui: false
-    filter-ui: false
-    max-items: 3
   - id: recent-news
     contents: data/news.yml
     template: _templates/listings/news.ejs
@@ -50,22 +14,13 @@ listing:
     sort-ui: false
     filter-ui: false
     page-size: 500
-  - id: recent-talks
-    contents: data/talks.yml
-    template: _templates/listings/talks.ejs
-    template-params:
-      mode: recent
-      count: 4
-    sort-ui: false
-    filter-ui: false
-    page-size: 500
 ---
 
 ```{=html}
 <style>#title-block-header{display:none}</style>
 ```
 
-::: {.hero}
+::: {.home-intro}
 ::: {.hero-portrait}
 ![](assets/img/portrait.jpg){fig-alt="Portrait of Thammarat Yawisit" fetchpriority="high" width="220" height="220"}
 :::
@@ -83,99 +38,15 @@ listing:
 {{< var position.institution >}} · {{< var position.city >}}
 :::
 
-::: {.mission}
-I work on the measurement chain of experimental physics: testing detector hardware, designing trigger and data-acquisition methods, and checking that the resulting signals can be trusted. My work so far has focused on optical modules and trigger systems for neutrino telescopes, and now includes the commissioning of an NMR quantum computer.
+::: {.bio}
+I am an engineer at the School of Engineering, KMITL, working on the measurement chain of experimental physics: testing detector hardware, designing trigger and data-acquisition methods, and checking that the resulting signals can be trusted. My work so far has focused on optical modules and trigger systems for neutrino telescopes (IceCube), and now includes the commissioning of an NMR quantum computer. I also teach Automation Engineering courses at KMITL.
 :::
 
-::: {.hero-links}
-[Curriculum Vitae](cv/index.qmd){.btn-tw .primary}
-[Publications](publications/index.qmd){.btn-tw}
-[Research](research/index.qmd){.btn-tw}
-[ORCID](https://orcid.org/0009-0006-9298-8862){.btn-tw}
-[Google Scholar](https://scholar.google.com/citations?user=w1ewAQ0AAAAJ){.btn-tw}
-[GitHub](https://github.com/poundthammaratx){.btn-tw}
-[Contact](cv/index.qmd#contact){.btn-tw}
+::: {.home-links}
+[CV](cv/index.qmd) · [Publications](publications/index.qmd) · [Google Scholar](https://scholar.google.com/citations?user=w1ewAQ0AAAAJ) · [ORCID](https://orcid.org/0009-0006-9298-8862) · [GitHub](https://github.com/poundthammaratx) · [Contact](cv/index.qmd#contact)
 :::
 :::
 :::
-
-```{=html}
-<section class="affil" aria-label="Affiliation">
-  <p class="affil-label">Affiliation</p>
-  <div class="affil-logos">
-    <a href="https://www.kmitl.ac.th/" title="King Mongkut's Institute of Technology Ladkrabang"><img src="assets/img/logos/kmitl.png" alt="King Mongkut's Institute of Technology Ladkrabang (KMITL)" width="588" height="288" loading="lazy"></a>
-    <a href="https://www.eng.kmitl.ac.th/" title="School of Engineering, KMITL"><img src="assets/img/logos/kmitl-engineering.png" alt="School of Engineering, KMITL" width="464" height="532" loading="lazy"></a>
-  </div>
-</section>
-```
-
-::: {.qa-grid}
-::: {}
-### Who
-
-Engineer, instructor and junior faculty member at the School of Engineering, KMITL (since October 2026), teaching three Automation Engineering courses in Term 2/2026. B.Eng. in Mechatronics and Automation Engineering, KMITL. Research experience at WIPAC (IceCube), KMITL and Chulabhorn Royal Academy. [More about me →](about/index.qmd)
-:::
-
-::: {}
-### What problems
-
-- How to test neutrino-telescope optical modules using cosmic-ray muons.
-- How to keep triggers efficient when detector channels are temporarily dead.
-- How reliable a signal is when part of the readout is lost.
-- How to commission quantum hardware for research and teaching.
-:::
-
-::: {}
-### What you can verify
-
-- Conference contributions, preprints and technical reports with DOIs or arXiv identifiers.
-- Open analysis code and an open-data system on GitHub.
-- Talks at CHEP 2026, INST 2026 and IceCube collaboration meetings.
-
-[Publications →](publications/index.qmd) · [Teaching →](teaching/index.qmd)
-:::
-:::
-
-## Research interests
-
-::: {.chips}
-- Experimental astroparticle physics
-- Neutrino and cosmic-ray detector instrumentation
-- Scientific data acquisition and signal processing
-- Measurement and control systems
-- Optics, photonics and advanced electronics
-- Quantum computing and quantum instrumentation
-- Scientific software and computational methods
-- Space science, deep-space observation and space technology
-:::
-
-## Selected research
-
-:::{#featured-research}
-:::
-
-[All research projects →](research/index.qmd) · [Space science & technology →](research/space/index.qmd)
-
-## Featured publications
-
-:::{#featured-pubs}
-:::
-
-[Full publication list with filters and BibTeX →](publications/index.qmd)
-
-## Teaching
-
-:::{#current-teaching}
-:::
-
-[Course details, schedules and earlier teaching →](teaching/index.qmd)
-
-## Engineering & software
-
-:::{#featured-engineering}
-:::
-
-[Engineering portfolio →](engineering/index.qmd)
 
 ## News
 
@@ -183,36 +54,3 @@ Engineer, instructor and junior faculty member at the School of Engineering, KMI
 :::
 
 [All news →](news/index.qmd)
-
-## Recent academic activities
-
-:::{#recent-talks}
-:::
-
-[All talks, teaching and service →](activities/index.qmd)
-
-## Contact {#contact}
-
-::: {.contact-grid}
-::: {}
-### Email
-
-[{{< var contact.email_user >}} (at) {{< var contact.email_domain >}}]{.obf-email}
-:::
-
-::: {}
-### Institution
-
-{{< var position.unit >}}<br>{{< var position.institution >}}<br>{{< var position.city >}}
-:::
-
-::: {}
-### Profiles
-
-[ORCID](https://orcid.org/0009-0006-9298-8862)<br>
-[Google Scholar](https://scholar.google.com/citations?user=w1ewAQ0AAAAJ)<br>
-[LinkedIn](https://www.linkedin.com/in/thammaratya)<br>
-[POUND — Detector Technologies](https://pound-global-website.vercel.app/)<br>
-[GitHub](https://github.com/poundthammaratx)
-:::
-:::
