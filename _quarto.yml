@@ -10,6 +10,7 @@ project:
     - assets/img/og-portrait.jpg
     - .nojekyll
     - robots.txt
+    - assets/fonts/
 
 # Draft pages (draft: true in front matter) are removed from the public build.
 draft-mode: gone
@@ -31,43 +32,19 @@ website:
   back-to-top-navigation: true
   bread-crumbs: false
   navbar:
-    background: "#090B0F"
-    foreground: "#B4BDC9"
-    title: "thammarat.yawisit"
+    background: "#FFFFFF"
+    foreground: "#3D444D"
+    title: "Thammarat Yawisit"
     collapse-below: lg
     left:
       - text: About
         href: about/index.qmd
       - text: Research
-        menu:
-          - text: All projects
-            href: research/index.qmd
-          - text: Space Science & Technology
-            href: research/space/index.qmd
+        href: research/index.qmd
       - text: Publications
         href: publications/index.qmd
       - text: Teaching
         href: teaching/index.qmd
-      - text: Engineering
-        href: engineering/index.qmd
-      - text: Activities
-        menu:
-          - text: Overview
-            href: activities/index.qmd
-          - text: Talks & Presentations
-            href: activities/index.qmd#talks
-          - text: Teaching
-            href: teaching/index.qmd
-          - text: Academic Service
-            href: activities/index.qmd#service
-          - text: Student Leadership
-            href: activities/index.qmd#leadership
-      - text: Recognition
-        href: recognition/index.qmd
-      - text: News
-        href: news/index.qmd
-      - text: Notes
-        href: notes/index.qmd
       - text: CV
         href: cv/index.qmd
     right:
@@ -84,10 +61,11 @@ website:
         href: "https://github.com/poundthammaratx"
         aria-label: "GitHub profile"
   page-footer:
-    background: "#090B0F"
-    foreground: "#8A96A6"
+    background: "#FFFFFF"
+    foreground: "#626A75"
     left: |
-      © 2026 Thammarat Yawisit · Content licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) unless noted.
+      © 2026 Thammarat Yawisit · Content licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) unless noted.<br>
+      [News](/news/index.qmd) · [Engineering](/engineering/index.qmd) · [Activities](/activities/index.qmd) · [Recognition](/recognition/index.qmd) · [Notes](/notes/index.qmd)
     right:
       - text: "Contact"
         href: cv/index.qmd#contact
@@ -102,7 +80,7 @@ website:
 
 format:
   html:
-    theme: [darkly, styles/theme.scss]
+    theme: [cosmo, styles/theme.scss]
     css: styles/site.css
     toc: false
     smooth-scroll: true
@@ -120,6 +98,6 @@ format:
           <meta name="google-site-verification" content="E6Nnrdexx2ESNb2Z0TVKy99jTXOIjrHUgf7PM0-MbeI" />
           <link rel="preconnect" href="https://fonts.googleapis.com">
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-          <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+          <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     include-after-body:
       - file: _includes/filters.html
