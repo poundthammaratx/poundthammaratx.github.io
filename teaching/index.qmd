@@ -20,7 +20,7 @@ listing:
 ---
 
 ::: {.section-intro}
-I teach in the B.Eng. Automation Engineering programme at the School of Engineering, KMITL, as an instructor in the laboratory and documentation courses below, each taught by a team of instructors.
+He teaches in the B.Eng. Automation Engineering programme at the School of Engineering, KMITL, as an instructor in the laboratory and documentation courses below, each taught by a team of instructors.
 :::
 
 ## Current courses {#current}
