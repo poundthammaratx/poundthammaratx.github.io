@@ -31,7 +31,7 @@ listing:
 ```
 
 ::: {.designation}
-{{< var position.display_title >}}<br>{{< var position.unit >}}
+{{< var position.display_title >}} at School of Engineering
 :::
 
 ::: {.affiliation}
@@ -39,7 +39,7 @@ listing:
 :::
 
 ::: {.bio}
-I am an engineer at the School of Engineering, KMITL, working on the measurement chain of experimental physics: testing detector hardware, designing trigger and data-acquisition methods, and checking that the resulting signals can be trusted. My work so far has focused on optical modules and trigger systems for neutrino telescopes (IceCube), and now includes the commissioning of an NMR quantum computer. I also teach Automation Engineering courses at KMITL.
+He is Junior Faculty at the School of Engineering, KMITL, working on the measurement chain of experimental physics: testing detector hardware, designing trigger and data-acquisition methods, and checking that the resulting signals can be trusted. His work so far has focused on optical modules and trigger systems for neutrino telescopes and now includes supporting the operation of SECAC CIRA Core and CIRA Quantum Research Center. He also teaches Automation Engineering courses at KMITL.
 :::
 
 ::: {.home-links}

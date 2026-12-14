@@ -8,14 +8,14 @@ toc-title: "On this page"
 ---
 
 ::: {.notice}
-**Research direction, not past space-flight work.** This page explains how my completed and current work relates to space science and space technology, and where I want to take it. I have not yet worked on a space mission or flight hardware. Each connection below names the existing work it builds on.
+**Research direction, not past space-flight work.** This page explains how Thammarat's completed and current work relates to space science and space technology, and where he wants to take it. He has not yet worked on a space mission or flight hardware. Each connection below names the existing work it builds on.
 :::
 
 ## Why the connection is natural
 
 Neutrino telescopes are observatories for deep space. IceCube watches for high-energy neutrinos produced by cosmic accelerators far outside the Galaxy, and it is one of the instruments of **multi-messenger astronomy**, alongside space-based gamma-ray and X-ray telescopes and gravitational-wave detectors. The engineering behind such observatories, with sensitive light detectors, fast and reliable triggers, and instruments that must work unattended in extreme environments, is the same engineering that space instruments need.
 
-My work sits on that shared ground: the **measurement chain** that turns a faint physical signal from space into data that can be trusted.
+His work sits on that shared ground: the **measurement chain** that turns a faint physical signal from space into data that can be trusted.
 
 ## Four connected threads
 
@@ -25,7 +25,7 @@ My work sits on that shared ground: the **measurement chain** that turns a faint
 
 ### Observing the universe through particles
 
-Cosmic-ray muons, the signal I used to validate IceCube-Gen2 optical modules, are produced when cosmic rays from space strike the atmosphere. Neutrino telescopes extend this to particles arriving from distant galaxies.
+Cosmic-ray muons, the signal he used to validate IceCube-Gen2 optical modules, are produced when cosmic rays from space strike the atmosphere. Neutrino telescopes extend this to particles arriving from distant galaxies.
 
 [Builds on: [IceCube-Gen2 module testing](../icecube-gen2-muon-testing/index.qmd)]{.r-note}
 :::
@@ -45,7 +45,7 @@ Optical modules for the South Pole must be built, tested and verified before dep
 
 ### Reliable triggering with failing channels
 
-Space-borne detectors lose channels to radiation effects, saturation and ageing, and they must decide on board what data to keep. My work on liveness-aware triggering asks how detection efficiency can be preserved when parts of a sensor array are temporarily unavailable.
+Space-borne detectors lose channels to radiation effects, saturation and ageing, and they must decide on board what data to keep. His work on liveness-aware triggering asks how detection efficiency can be preserved when parts of a sensor array are temporarily unavailable.
 
 [Builds on: [Liveness-aware triggering](../liveness-aware-trigger/index.qmd) (simulation)]{.r-note}
 :::
@@ -55,7 +55,7 @@ Space-borne detectors lose channels to radiation effects, saturation and ageing,
 
 ### Optics, photonics and quantum sensing
 
-Photonic devices, optical sensing and quantum measurement are core technologies for space telescopes, optical communication and precision sensors. This is the focus of my planned M.Sc. in Optics and Photonics and of my current work commissioning an NMR quantum computer.
+Photonic devices, optical sensing and quantum measurement are core technologies for space telescopes, optical communication and precision sensors. This is the focus of his planned M.Sc. in Optics and Photonics and of his work on the NMR quantum computer project.
 
 [Builds on: [NMR quantum computer commissioning](../nmr-quantum-computer-commissioning/index.qmd); planned M.Sc. at KIT]{.r-note}
 :::
@@ -63,7 +63,7 @@ Photonic devices, optical sensing and quantum measurement are core technologies 
 
 ## Mapping current work to space applications
 
-| My work (status) | Shared problem | Space-science or space-technology counterpart |
+| Work (status) | Shared problem | Space-science or space-technology counterpart |
 |---|---|---|
 | Cosmic muon-based testing of IceCube-Gen2 optical modules (completed, measured) | Calibrating photodetectors with natural signals | In-flight calibration of space detectors with cosmic rays and other natural sources |
 | LOM-16 construction and pre-freezer verification (completed) | Hardware that cannot be repaired after deployment | Qualification and acceptance testing of flight hardware before launch |
@@ -74,7 +74,7 @@ Photonic devices, optical sensing and quantum measurement are core technologies 
 | Planned M.Sc. in Optics and Photonics (planned) | Photonic devices, optical sensing, detection and testing | Optical payloads, photonic sensors and optical communication |
 
 
-## Directions I want to pursue
+## Directions he wants to pursue
 
 - **Instrumentation for space-based and multi-messenger astronomy**, including photodetectors and readout for particle and photon detection.
 - **Fault-tolerant on-board triggering and data selection** for detectors whose channels degrade over a mission.

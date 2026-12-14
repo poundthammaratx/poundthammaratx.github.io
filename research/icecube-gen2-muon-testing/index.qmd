@@ -78,7 +78,7 @@ The analysis used cosmic-ray muon data from the first six LOM-16 optical modules
 
 ## Individual role and contributions
 
-My project in the programme was the design and validation of the cosmic muon-based testing method, carried out under the supervision listed above. I developed the analysis code published in the public repository, co-authored the technical report with my supervisors, and presented the work at the WIPAC Group Meeting on 28 July 2025. I also contributed to LOM-16 construction (PMT installation, hemisphere integration, mechanical sub-assembly, final assembly and pre-freezer verification), in particular on module LOM-16-09; a separate single-author report documents this work.
+His project in the programme was the design and validation of the cosmic muon-based testing method, carried out under the supervision listed above. He developed the analysis code published in the public repository, co-authored the technical report with his supervisors, and presented the work at the WIPAC Group Meeting on 28 July 2025. He also contributed to LOM-16 construction (PMT installation, hemisphere integration, mechanical sub-assembly, final assembly and pre-freezer verification), in particular on module LOM-16-09; a separate single-author report documents this work.
 
 ## Results and limitations
 
