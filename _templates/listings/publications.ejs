@@ -4,6 +4,7 @@
 // renders a compact list of items with featured: true.
 const tp = (typeof templateParams !== 'undefined' && templateParams) || {};
 const featuredOnly = tp.mode === 'featured';
+const homeMode = tp.mode === 'home';
 const esc = (s) => String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const typeNames = { journal: 'Journal article', proceedings: 'Conference proceedings', abstract: 'Conference abstract / presentation', preprint: 'Preprint', report: 'Technical report', other: 'Other scholarly output' };
 const statusClass = { published: 'published', accepted: 'published', 'under-review': 'review', submitted: 'submitted', presented: 'presented', preprint: 'preprint', report: 'report' };
@@ -24,9 +25,21 @@ const getYear = (it) => Number(it.year) || 0;
 let pubs = items.filter(it => !it.hidden && (!featuredOnly || it.featured === true));
 pubs.sort((a, b) => (getYear(b) - getYear(a)) || String(b.sortdate || '').localeCompare(String(a.sortdate || '')));
 const years = [...new Set(pubs.map(getYear))];
+const citeText = (it) => `${(it.authors || []).join(', ')} (${it.year}). ${it.title}. ${it.venue}.` + (it.doi ? ` https://doi.org/${it.doi}` : (it.arxiv ? ` arXiv:${it.arxiv}` : ''));
 const uniq = (k) => [...new Set(pubs.map(it => it[k]).filter(Boolean))].sort();
 %>
 ```{=html}
+<% if (homeMode) { %>
+<ul class="records pub-cards">
+<% for (const it of pubs.slice(0, Number(tp.count) || 4)) { %>
+  <li class="record">
+    <p class="r-title"><a href="<%- tp.href || 'publications/' %>#<%= it.id %>"><%= it.title %></a></p>
+    <p class="r-metaline"><span class="r-year"><%= it.year %></span> · <%= it.venue %> · <%= (it.authors || []).length === 1 ? 'Sole author' : ((it.authors || [])[0] === 'T. Yawisit' ? 'First author' : 'Co-author') %></p>
+    <div class="r-meta"><span class="badge-tw status-<%= statusClass[it.status] || 'info' %>"><%= it.status_label || it.status %></span></div>
+  </li>
+<% } %>
+</ul>
+<% } else { %>
 <% if (!featuredOnly) { %>
 <div class="filter-bar" data-filter-group="pubs" role="search" aria-label="Filter publications">
   <label>Year
@@ -68,10 +81,12 @@ const uniq = (k) => [...new Set(pubs.map(it => it[k]).filter(Boolean))].sort();
       <% if (!featuredOnly) { %>
         <% if (it.abstract) { %><details><summary>Abstract</summary><p><%= it.abstract %></p></details><% } %>
         <details><summary>BibTeX</summary><pre><code><%= bibtex(it) %></code></pre></details>
+        <button type="button" class="copy-cite" data-cite="<%= citeText(it) %>">Copy citation</button>
       <% } %>
     </li>
   <% } %>
   </ul>
 <% } %>
 </div>
+<% } %>
 ```

@@ -25,7 +25,7 @@ No R, Python or Jupyter is required: the site contains no executable code cells.
 | `about/`, `research/`, `publications/`, `engineering/`, `activities/`, `recognition/`, `notes/`, `cv/` | Site sections |
 | `research/<slug>/index.qmd`, `engineering/<slug>/index.qmd` | One folder per project (front matter drives the listing cards) |
 | `notes/posts/<date-slug>/index.qmd` | Notes and updates (RSS at `/notes/index.xml`) |
-| `styles/theme.scss`, `styles/site.css` | Design system: colour tokens, typography, components |
+| `styles/theme.scss`, `styles/site.css` | Design system: colour tokens, typography, components (see [`docs/DESIGN.md`](docs/DESIGN.md)) |
 | `_includes/filters.html` | Small script for publication/talk filters and e-mail obfuscation |
 | `assets/` | Portrait, social preview image, favicon, CV PDF |
 | `.github/workflows/publish.yml` | Build on every PR; build and deploy on push to `main` |

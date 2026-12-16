@@ -1,85 +1,105 @@
 /*-- scss:defaults --*/
 
-// ---- Colour system: clean, light, classic academic -------------------------
-// White page, near-black text, one deep-blue accent. All text colours meet
-// WCAG AA contrast on $bg and $surface.
-$bg:        #FFFFFF;   // page background
-$surface:   #F7F8FA;   // subtle panels
-$surface-2: #F1F3F6;   // inputs, code, hover
-$line:      #E5E7EB;   // hairline borders
-$line-2:    #D1D5DB;   // stronger borders
-$text:      #1F2328;   // body text
-$text-2:    #3D444D;   // secondary text
-$muted:     #626A75;   // meta text
-$accent:    #1F4E8C;   // deep academic blue
-$accent-2:  #2E7D4F;   // green (positive states)
-$amber:     #9A6400;   // pending / under review
-$violet:    #6B4FA8;   // planned
-$heading:   #111418;
+// ---- Colour system: navy, royal blue, purple, white and gold ---------------
+// Design tokens inspired by a Thai higher-education palette. They are not an
+// official identity and no agency or university branding is used.
+// Contrast (WCAG 2.2): white on navy 15.97:1 · gold on navy 6.60:1 ·
+// white on purple 10.62:1 · royal blue on white 6.70:1 · dark gold on white 4.91:1.
+// Bright gold (#C9A227) is never used as text on a light background.
+$bg:            #F8F7FC;   // near-white with a faint lavender tint
+$surface:       #FFFFFF;
+$surface-alt:   #ECE8F6;   // soft lavender for alternating sections
+$ink:           #141A2B;
+$ink-muted:     #4A5068;
+$border:        #DCD8E8;
+
+$brand:         #14213D;   // navy: hero, page banners, footer
+$brand-2:       #1F3360;   // lighter navy for hovers on dark
+$purple:        #4C2A85;   // the one dark band, tags, eyebrows
+$action:        #1D4ED8;   // royal blue: links and buttons on light
+$action-hover:  #1E40AF;
+$gold:          #C9A227;   // rules, eyebrows on navy, focus on dark
+$gold-text:     #8A6D0B;   // the only gold allowed as text on white
+$green:         #1E6B42;   // positive status
+$amber:         #8A5A00;   // pending status
+
+// No Google Fonts call from the Bootswatch base theme.
+$web-font-path: false;
 
 $body-bg:    $bg;
-$body-color: $text;
-$primary:    $accent;
-$secondary:  $muted;
-$success:    $accent-2;
+$body-color: $ink;
+$primary:    $action;
+$secondary:  $ink-muted;
+$success:    $green;
 $warning:    $amber;
-$link-color: $accent;
-$link-hover-color: #163A69;
-$link-decoration: none;
+$link-color: $action;
+$link-hover-color: $action-hover;
+$link-decoration: underline;
 
-$navbar-bg: $bg;
-$navbar-fg: $text-2;
-$navbar-hl: $accent;
-$footer-bg: $bg;
-$footer-fg: $muted;
+$navbar-bg: $surface;
+$navbar-fg: $ink;
+$navbar-hl: $action;
+$footer-bg: $brand;
+$footer-fg: #FFFFFF;
 
-$border-color: $line;
-$border-radius: 6px;
-$border-radius-lg: 10px;
+$border-color: $border;
+$enable-rounded: false;
+$enable-shadows: false;
+$border-radius: 0;
+$border-radius-sm: 0;
+$border-radius-lg: 0;
 
-$input-bg: $surface-2;
-$input-color: $text;
-$input-border-color: $line-2;
+$input-bg: $surface;
+$input-color: $ink;
+$input-border-color: $border;
 $dropdown-bg: $surface;
-$dropdown-border-color: $line-2;
-$dropdown-link-color: $text-2;
-$dropdown-link-hover-bg: $surface-2;
-$dropdown-link-hover-color: $accent;
-$table-color: $text;
-$table-border-color: $line;
-$table-striped-bg: $surface;
-$code-color: $text-2;
+$dropdown-border-color: $border;
+$dropdown-link-color: $ink;
+$dropdown-link-hover-bg: $surface-alt;
+$dropdown-link-hover-color: $action;
+$table-color: $ink;
+$table-border-color: $border;
+$table-striped-bg: $surface-alt;
+$code-color: $ink;
 $code-block-bg: $surface;
-$toc-color: $muted;
-$text-muted: $muted;
+$toc-color: $ink-muted;
+$text-muted: $ink-muted;
 
-// ---- Typography ------------------------------------------------------------
-// Computer Modern (CMU Serif), the LaTeX typeface used across STEM papers and theses.
-$font-family-sans-serif: "CMU Serif", "Latin Modern Roman", "Computer Modern", Georgia, "Times New Roman", serif;
-$font-family-monospace: "JetBrains Mono", "IBM Plex Mono", SFMono-Regular, Menlo, Consolas, monospace;
-$headings-font-family: "CMU Serif", "Latin Modern Roman", "Computer Modern", Georgia, serif;
-$headings-font-weight: 700;
-$headings-color: $heading;
-$font-size-root: 18.5px;
-$line-height-base: 1.7;
+// ---- Typography: IBM Plex Sans / IBM Plex Sans Thai (self-hosted, OFL) ------
+$font-family-sans-serif: "IBM Plex Sans", "IBM Plex Sans Thai", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$font-family-monospace: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+$headings-font-family: $font-family-sans-serif;
+$headings-font-weight: 600;
+$headings-color: $ink;
+$font-size-root: 17px;
+$line-height-base: 1.65;
 
 /*-- scss:rules --*/
 
 :root {
-  --tw-bg: #{$bg};
-  --tw-surface: #{$surface};
-  --tw-surface-2: #{$surface-2};
-  --tw-line: #{$line};
-  --tw-line-2: #{$line-2};
-  --tw-text: #{$text};
-  --tw-text-2: #{$text-2};
-  --tw-muted: #{$muted};
-  --tw-accent: #{$accent};
-  --tw-accent-2: #{$accent-2};
-  --tw-amber: #{$amber};
-  --tw-violet: #{$violet};
-  --tw-mono: #{inspect($font-family-monospace)};
-  --tw-head: #{inspect($headings-font-family)};
-  --tw-heading: #{$heading};
+  --color-bg: #{$bg};
+  --color-surface: #{$surface};
+  --color-surface-alt: #{$surface-alt};
+  --color-ink: #{$ink};
+  --color-ink-muted: #{$ink-muted};
+  --color-border: #{$border};
+  --color-brand: #{$brand};
+  --color-brand-2: #{$brand-2};
+  --color-brand-ink: #FFFFFF;
+  --color-purple: #{$purple};
+  --color-action: #{$action};
+  --color-action-hover: #{$action-hover};
+  --color-gold: #{$gold};
+  --color-gold-text: #{$gold-text};
+  --color-green: #{$green};
+  --color-amber: #{$amber};
+  --font-mono: #{inspect($font-family-monospace)};
+
+  --fs-display: clamp(2.75rem, 1.5rem + 5.5vw, 6rem);
+  --fs-h1: clamp(2.5rem, 1.6rem + 4vw, 4.75rem);
+  --fs-h2: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem);
+  --space-section: clamp(3.5rem, 2rem + 5vw, 7rem);
+  --gutter: clamp(1rem, .5rem + 2.5vw, 2.5rem);
+  --max-w: 75rem;
   color-scheme: light;
 }

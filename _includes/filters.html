@@ -39,3 +39,22 @@ document.querySelectorAll('.obf-email').forEach(function (el) {
   el.replaceWith(link);
 });
 </script>
+<script>
+// "Copy citation" buttons on the publications page.
+document.querySelectorAll('.copy-cite').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var t = b.getAttribute('data-cite'); var label = b.textContent;
+    var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = label; }, 1600); };
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, function () {}); 
+  });
+});
+</script>
+<script>
+// Mobile menu: Escape closes it and returns focus to the menu button.
+document.addEventListener('keydown', function (e) {
+  if (e.key !== 'Escape') return;
+  var btn = document.querySelector('.navbar-toggler[aria-expanded="true"]');
+  if (!btn) return;
+  btn.click(); btn.focus();
+});
+</script>
