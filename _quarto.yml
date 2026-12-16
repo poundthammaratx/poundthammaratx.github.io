@@ -33,8 +33,9 @@ website:
   bread-crumbs: false
   navbar:
     background: "#FFFFFF"
-    foreground: "#3D444D"
+    foreground: "#141A2B"
     title: "Thammarat Yawisit"
+    pinned: true
     collapse-below: lg
     left:
       - text: About
@@ -61,8 +62,8 @@ website:
         href: "https://github.com/poundthammaratx"
         aria-label: "GitHub profile"
   page-footer:
-    background: "#FFFFFF"
-    foreground: "#626A75"
+    background: "#14213D"
+    foreground: "#FFFFFF"
     left: |
       © 2026 Thammarat Yawisit · Content licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) unless noted.<br>
       [News](/news/index.qmd) · [Engineering](/engineering/index.qmd) · [Activities](/activities/index.qmd) · [Recognition](/recognition/index.qmd) · [Notes](/notes/index.qmd)
@@ -83,6 +84,8 @@ format:
     theme: [cosmo, styles/theme.scss]
     css: styles/site.css
     toc: false
+    title-block-banner: "#14213D"
+    title-block-banner-color: "#FFFFFF"
     smooth-scroll: true
     link-external-newwindow: true
     link-external-icon: false
@@ -96,8 +99,10 @@ format:
     include-in-header:
       - text: |
           <meta name="google-site-verification" content="E6Nnrdexx2ESNb2Z0TVKy99jTXOIjrHUgf7PM0-MbeI" />
-          <link rel="preconnect" href="https://fonts.googleapis.com">
-          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-          <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+          <link rel="preload" href="/assets/fonts/plex/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+          <meta name="theme-color" content="#14213D">
+    include-before-body:
+      - text: |
+          <a class="skip-link" href="#quarto-document-content">Skip to content</a>
     include-after-body:
       - file: _includes/filters.html

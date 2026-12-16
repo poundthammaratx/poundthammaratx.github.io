@@ -1,10 +1,32 @@
 ---
-title: "Thammarat Yawisit"
-description: "Engineer at KMITL working on instrumentation, data acquisition and signal processing for experimental physics, including neutrino telescope optical modules and trigger systems."
-page-layout: article
+pagetitle: "Junior Faculty, Instructor and Engineer at KMITL"
+description: "Junior Faculty, Instructor and Engineer at the School of Engineering, KMITL, working on instrumentation, data acquisition and signal processing for experimental physics."
+page-layout: custom
+body-classes: home
 title-block-banner: false
+title-block-style: none
 toc: false
 listing:
+  - id: home-projects
+    contents:
+      - "research/*/index.qmd"
+      - "!research/space/index.qmd"
+    template: _templates/listings/cards.ejs
+    sort: "order"
+    max-items: 3
+    fields: [title, description, categories, status, status-label, evidence, period, path]
+    sort-ui: false
+    filter-ui: false
+  - id: home-pubs
+    contents: data/publications.yml
+    template: _templates/listings/publications.ejs
+    template-params:
+      mode: home
+      count: 4
+      href: "publications/"
+    sort-ui: false
+    filter-ui: false
+    page-size: 500
   - id: recent-news
     contents: data/news.yml
     template: _templates/listings/news.ejs
@@ -17,40 +39,110 @@ listing:
 ---
 
 ```{=html}
-<style>#title-block-header{display:none}</style>
+<section class="hero-band" aria-labelledby="hero-name">
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="eyebrow">School of Engineering · KMITL · Bangkok</span>
+      <h1 class="hero-name" id="hero-name">Thammarat Yawisit</h1>
+      <p class="hero-role">Junior Faculty, Instructor and Engineer</p>
+      <p class="hero-line">Building and validating the measurement chain of experimental physics: detector testing, trigger and data-acquisition methods, and signals that can be trusted.</p>
+      <div class="home-actions">
+        <a class="btn-tw gold" href="cv/">View CV</a>
+        <a class="btn-tw" href="cv/#contact">Contact</a>
+      </div>
+    </div>
+    <div class="hero-portrait">
+      <img src="assets/img/portrait.jpg" alt="Portrait of Thammarat Yawisit" width="640" height="640" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="areas-h">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="eyebrow">Expertise</span><h2 id="areas-h">Research areas</h2></div>
+      <a class="more" href="research/">All research →</a>
+    </div>
+    <div class="areas">
+      <div><span class="num">01</span><h3>Detector testing and validation</h3><p>Testing detector hardware with natural signals such as cosmic-ray muons, as in the validation of IceCube-Gen2 optical modules at WIPAC.</p></div>
+      <div><span class="num">02</span><h3>Trigger and data acquisition</h3><p>Trigger logic for multi-PMT optical modules that stays efficient when some channels are temporarily unavailable (simulation studies).</p></div>
+      <div><span class="num">03</span><h3>Measurement and signal processing</h3><p>Waveform processing and methods that quantify how reliable a signal is when part of the readout is lost.</p></div>
+      <div><span class="num">04</span><h3>Quantum and photonic instrumentation</h3><p>Supporting the operation of SECAC CIRA Core and CIRA Quantum Research Center, and simulation studies of single-photon detector arrays.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" aria-labelledby="projects-h">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="eyebrow">Projects</span><h2 id="projects-h">Selected projects</h2></div>
+      <a class="more" href="research/">All projects →</a>
+    </div>
 ```
 
-::: {.home-intro}
-::: {.hero-portrait}
-![](assets/img/portrait.jpg){fig-alt="Portrait of Thammarat Yawisit" fetchpriority="high" width="220" height="220"}
+:::{#home-projects}
 :::
 
-::: {.hero-text}
 ```{=html}
-<h1 class="hero-name">Thammarat Yawisit</h1>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="pubs-h">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="eyebrow">Publications</span><h2 id="pubs-h">Latest publications</h2></div>
+      <a class="more" href="publications/">All publications →</a>
+    </div>
 ```
 
-::: {.designation}
-{{< var position.display_title >}} at School of Engineering
+:::{#home-pubs}
 :::
 
-::: {.affiliation}
-{{< var position.institution >}} · {{< var position.city >}}
-:::
+```{=html}
+  </div>
+</section>
 
-::: {.bio}
-He is Junior Faculty at the School of Engineering, KMITL, working on the measurement chain of experimental physics: testing detector hardware, designing trigger and data-acquisition methods, and checking that the resulting signals can be trusted. His work so far has focused on optical modules and trigger systems for neutrino telescopes and now includes supporting the operation of SECAC CIRA Core and CIRA Quantum Research Center. He also teaches Automation Engineering courses at KMITL.
-:::
+<section class="section band" aria-labelledby="focus-h">
+  <div class="wrap">
+    <span class="eyebrow">Research focus</span>
+    <h2 id="focus-h">The measurement chain, from sensor to physics result</h2>
+    <div class="focus">
+      <div><h3>Validate the hardware</h3><p>Test detector modules with natural signals before they are deployed where they cannot be repaired.</p></div>
+      <div><h3>Keep triggers reliable</h3><p>Design trigger observables that remain efficient when channels drop out or go dead.</p></div>
+      <div><h3>Trust the signal</h3><p>Quantify how much a physics signal can be trusted when part of the readout is lost.</p></div>
+    </div>
+  </div>
+</section>
 
-::: {.home-links}
-[CV](cv/index.qmd) · [Publications](publications/index.qmd) · [Google Scholar](https://scholar.google.com/citations?user=w1ewAQ0AAAAJ) · [ORCID](https://orcid.org/0009-0006-9298-8862) · [GitHub](https://github.com/poundthammaratx) · [Contact](cv/index.qmd#contact)
-:::
-:::
-:::
-
-## News
+<section class="section" aria-labelledby="news-h">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="eyebrow">News</span><h2 id="news-h">Recent news</h2></div>
+      <a class="more" href="news/">All news →</a>
+    </div>
+```
 
 :::{#recent-news}
 :::
 
-[All news →](news/index.qmd)
+```{=html}
+  </div>
+</section>
+
+<section class="section alt contact-strip" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Contact</span>
+      <h2 id="contact-h">Get in touch</h2>
+      <p>For research collaboration, teaching or speaking enquiries.</p>
+    </div>
+    <div class="home-actions">
+      <a class="btn-tw primary" href="cv/#contact">Contact details</a>
+      <a class="btn-tw" href="https://orcid.org/0009-0006-9298-8862">ORCID</a>
+      <a class="btn-tw" href="https://scholar.google.com/citations?user=w1ewAQ0AAAAJ">Google Scholar</a>
+      <a class="btn-tw" href="https://www.linkedin.com/in/thammaratya">LinkedIn</a>
+      <a class="btn-tw" href="https://github.com/poundthammaratx">GitHub</a>
+    </div>
+  </div>
+</section>
+```
